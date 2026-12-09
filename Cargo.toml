@@ -1,0 +1,14 @@
+[package]
+name = "motion-easing-kit"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency 2D motion graphics math crate: cubic-bezier easing, damped spring curves, SMPTE/frame timecode conversion, and deterministic rank interpolation for data-driven animations."
+license = "MIT"
+homepage = "https://motionclipai.com/"
+repository = "https://github.com/framekit-lab/motion-easing-kit-rs"
+documentation = "https://docs.rs/motion-easing-kit"
+readme = "README.md"
+keywords = ["animation", "easing", "bezier", "motion", "timecode"]
+categories = ["graphics", "mathematics", "multimedia::video"]
+
+[dependencies]
